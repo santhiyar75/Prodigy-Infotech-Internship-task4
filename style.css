@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+    color: black;
+}
+
+.title{
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between; 
+    padding: 15px 50px;
+    background-color: #022941;
+}
+
+
+.items {
+    display: flex;
+}
+
+.items li a {
+    margin-left: 25px;
+    color: white;
+    text-decoration: none;  
+}
+
+.items li a:hover {
+    text-decoration: underline;
+}
+
+.me {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 80px 50px;
+}
+
+.me-content h1 {
+    font-size: 40px;
+}
+
+.me-content span {
+    color: #0a3d62;
+}
+
+.me-content h3 {
+    margin: 10px 0;
+}
+
+.me-content p {
+    max-width: 400px;
+    margin: 15px 0;
+}
+
+.me-img img {
+    width: 220px;
+    border-radius: 50%;
+}
+
+
+.aboutme {
+    padding: 60px 80px;
+    background-color: #83b2e1;
+}
+
+.aboutme h2 {
+    margin-bottom: 20px;
+    color: #0a3d62;
+}
+
+
+.skills {
+    padding: 60px 80px;
+}
+
+.myskills {
+    display: flex;
+    gap: 15px;
+}
+
+.skill {
+    background-color: #0a3d62;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.projects {
+    padding: 60px 80px;
+    background-color: #83b2e1;
+}
+
+.project-card {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
